@@ -1,6 +1,6 @@
-<h1 style="display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.2rem;">
-  <img src="assets/AfterSight%20Logo.png" alt="AfterSight logo" width="64" />
-  <span>From Caption Search to Rich Media Retrieval</span>
+<h1>
+  <img src="assets/AfterSight%20Logo.png" alt="AfterSight logo" width="44" align="absmiddle" />
+  From Caption Search to Rich Media Retrieval
 </h1>
 
 ## *AfterSight: extracting structured signals from images and reusing them for richer media retrieval.*

@@ -1,6 +1,6 @@
-<h1 style="display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.2rem;">
-  <img src="assets/AfterSight%20Logo.png" alt="AfterSight logo" width="64" />
-  <span>AfterSight</span>
+<h1>
+  <img src="assets/AfterSight%20Logo.png" alt="AfterSight logo" width="44" align="absmiddle" />
+  AfterSight
 </h1>
 
 <p style="margin-top: 0; margin-bottom: 0.6rem;">
