@@ -15,6 +15,13 @@ AfterSight fingerprints files, reconciles on-disk + EXIF timestamps, asks Google
 
 By splitting narrative, lexical, OCR, and absolute fields into their own indexes—and fusing results with Reciprocal Rank Fusion—the project gives agentic or RAG systems a way to ask semantically nuanced questions (“show me candid, wide‑angle beach shots captured near sunrise from last winter”) and actually get grounded answers.
 
+## Demo
+| Semantic search | OCR / lexical search | Chronological search |
+| --- | --- | --- |
+| <img src="assets/search%20-%20public%20building%20with%20a%20flag%20and%20parked%20cars.png" alt="Semantic search results" width="260"> | <img src="assets/search%20-%20agreement.png" alt="OCR lexical search results" width="260"> | <img src="assets/search%20%28chrono%29%20-%20morning.png" alt="Chronological search results" width="260"> |
+
+For the full walkthrough, read [article.md](article.md) or the published Medium post: [From Caption Search to Rich Media Retrieval](https://medium.com/@hitesh-goyal/from-caption-search-to-rich-media-retrieval-dbefd81c3823).
+
 ## File System
 - **Indexer (`utils/io.py`)** — Walk `images_root/`, hash each asset, normalize paths, extract whitelisted EXIF/HEIF tags, and emit a `dates` block with reliability flags.
 - **Captioner (`utils/prompt.py`)** — Assemble the batch prompt from the manifest-driven `/prompts/common`, `/prompts/batch`, and `/prompts/describe_image` prompt assets, send Gemini requests for supported images, and enforce the `content/context` schema.
