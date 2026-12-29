@@ -7,6 +7,8 @@
   <strong>Image-first media search with metadata-aware retrieval.</strong>
 </p>
 
+<p style="margin-top: 0;">Project page: <a href="https://hiteshgoyal.me/projects/media-search-engine/">Aftersight on hiteshgoyal.me</a></p>
+
 <p style="margin-top: 0;">
   AfterSight turns a folder of local media into a structured search surface.
 </p>
